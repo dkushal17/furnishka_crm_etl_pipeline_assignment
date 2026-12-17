@@ -1,0 +1,12 @@
+lead_id,name,company,email,phone,stage,priority,score,reason,renewal_due,contract_end,lifetime_value,owner,team,run_date
+L0097,Liam Müller,Orbit Logistics 34,liam.muller@orbit-logistics-34.example.com,,Disqualified,Low,3.0,Status is Disqualified.,,,,s.ali,No Action,2026-11-16
+L0034,Sofia Iyer,Zen Works 68,sofia.iyer@zen-works-68.example.com,919816095815,Disqualified,Low,0.0,Status is Disqualified.,,,,m.chen,No Action,2026-11-16
+L0087,Sofia Roy,North Retail 95,sofia.roy@north-retail-95.example.com,2455551201,Disqualified,Low,0.0,Status is Disqualified.,,,,a.rao,No Action,2026-11-16
+L0099,Priya Mehta,North Logistics 51,priya.mehta@north-logistics-51.example.com,919883774469,Disqualified,Low,0.0,Status is Disqualified.,,,,,No Action,2026-11-16
+L0151,Dev Nguyen,Pioneer Studio 54,dev.nguyen@pioneer-studio-54.example.com,,Disqualified,Low,0.0,Status is Disqualified.,,,,,No Action,2026-11-16
+L0199,Isha Fox,Bright Studio 37,isha.fox@bright-studio-37.example.com,9255553514,Disqualified,Low,0.0,Status is Disqualified.,,,,s.ali,No Action,2026-11-16
+L0201,Liam Kapoor,Cedar Retail 63,liam.kapoor@cedar-retail-63.example.com,919890956358,Disqualified,Low,0.0,Status is Disqualified.,,,,s.ali,No Action,2026-11-16
+L0210,Emma Brown,North Works 87,emma.brown@north-works-87.example.com,919834064874,Disqualified,Low,0.0,Status is Disqualified.,,,,s.ali,No Action,2026-11-16
+L0215,Dev Garcia,Zen Finance 35,dev.garcia@zen-finance-35.example.com,,Disqualified,Low,0.0,Status is Disqualified.,,,,s.ali,No Action,2026-11-16
+L0216,Nina Brown,Orbit Systems 82,nina.brown@orbit-systems-82.example.com,919892466364,Disqualified,Low,0.0,Status is Disqualified.,,,,k.dsouza,No Action,2026-11-16
+L0230,Kabir Das,Zen Systems 44,kabir.das@zen-systems-44.example.com,,Disqualified,Low,0.0,Status is Disqualified.,,,,a.rao,No Action,2026-11-16

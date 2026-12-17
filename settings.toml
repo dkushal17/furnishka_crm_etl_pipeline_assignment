@@ -1,0 +1,79 @@
+# Every number the business rules use lives here, never in the code.
+# Every threshold is a starting value. I would review them monthly.
+
+# Change this label by hand whenever any rule changes (decision D4). A changed number with the old label stops the run (D24).
+# v0 = the rules as submitted. The next rule change becomes v1.
+rule_version = "v0"
+
+# Default "today". The command line (--today) overrides it. Never read the system clock.
+today = "2026-11-16"
+
+[paths]
+# Relative to the project folder.
+raw_dir = "data/raw"
+database = "output/crm.db"
+
+[score]
+# Activity age: full points up to full_weight_days, half points up to half_weight_days, then zero.
+full_weight_days = 30
+half_weight_days = 90
+
+[score.points]
+demo_request = 30
+meeting = 20
+call = 10
+form_submit = 10
+web_visit = 2
+email_open = 1
+
+[score.caps]
+# Many cheap activities must not look like sales readiness. Maximum total points per type.
+web_visit = 10
+email_open = 10
+
+[thresholds]
+mql_score = 30   # starting value, not yet tested against outcomes
+sql_score = 60   # starting value, not yet tested against outcomes
+
+[renewal]
+# Contract size (order amount) decides how early we contact the customer.
+big_amount = 60000
+mid_amount = 24000
+window_days_big = 90
+window_days_mid = 60
+window_days_small = 30
+overdue_grace_days = 60    # ended up to this many days ago = Renewal Overdue; later = Churned
+high_priority_days = 14    # renewal due within this many days = High priority
+
+[onboarding]
+# Employees first. If employees are blank, use order amount.
+employees_mid = 100
+employees_big = 500
+days_small = 30
+days_mid = 45
+days_big = 60
+amount_mid = 24000
+amount_big = 60000
+
+[windows]
+recent_ticket_days = 30    # "recent" ticket = opened in the last 30 days
+recent_demo_days = 30
+lost_recontact_days = 30   # a Lost lead with a demo or form in this window is not Lost
+dormant_days = 90
+
+[win_back]
+# A churned customer who did one of these in the last signal_days is High priority in Win-back.
+# Email opens and web visits are left out: they are weak signals and would make "High" common.
+signal_days = 30
+signal_types = ["meeting", "call", "demo_request", "form_submit"]
+# Win-back calls a churned customer for this many days after the contract ended (one contract length).
+# After that: Marketing Nurture, Low priority, unless they show a signal above (then Win-back, High).
+max_days = 365
+
+[sales]
+# Enterprise Sales if employees >= enterprise_employees or deal >= enterprise_deal_amount.
+enterprise_employees = 500
+enterprise_deal_amount = 60000
+
+[bad_run]
+max_row_drop_pct = 30      # stop the run if a file has this much fewer rows than the last good run

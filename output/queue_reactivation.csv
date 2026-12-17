@@ -1,0 +1,11 @@
+lead_id,name,company,email,phone,stage,priority,score,reason,renewal_due,contract_end,lifetime_value,owner,team,run_date
+L0007,Nina Fox,North Works 54,nina.fox@north-works-54.example.com,,Dormant,Low,0.0,No activity for 257 days and created more than 90 days ago.,,,,a.rao,Reactivation,2026-11-16
+L0054,Emma Kapoor,Zen Works 95,emma.kapoor@zen-works-95.example.com,,Dormant,Low,0.0,No activity for 265 days and created more than 90 days ago.,,,,k.dsouza,Reactivation,2026-11-16
+L0077,Omar Das,Zen Logistics 46,omar.das@zen-logistics-46.example.com,,Dormant,Low,0.0,No activity for 215 days and created more than 90 days ago.,,,,s.ali,Reactivation,2026-11-16
+L0115,Sofia Walker,Blue Health 52,sofia.walker@blue-health-52.example.com,919814809280,Dormant,Low,0.0,No activity for 363 days and created more than 90 days ago.,,,,,Reactivation,2026-11-16
+L0128,Ethan Kapoor,Apex Foods 61,ethan.kapoor@apex-foods-61.example.com,919816232730,Dormant,Low,0.0,No activity for 323 days and created more than 90 days ago.,,,,m.chen,Reactivation,2026-11-16
+L0164,Olivia Khan,Cedar Foods 42,olivia.khan@cedar-foods-42.example.com,3835558433,Dormant,Low,0.0,No activity for 193 days and created more than 90 days ago.,,,,,Reactivation,2026-11-16
+L0171,Maya Kapoor,Nova Mobility 93,maya.kapoor@nova-mobility-93.example.com,7485551306,Dormant,Low,0.0,No activity for 322 days and created more than 90 days ago.,,,,m.chen,Reactivation,2026-11-16
+L0194,Zara Roy,Bright Mobility 1,zara.roy@bright-mobility-1.example.com,919815935671,Dormant,Low,0.0,No activity for 136 days and created more than 90 days ago.,,,,a.rao,Reactivation,2026-11-16
+L0202,Emma Costa,Bright Mobility 77,emma.costa@bright-mobility-77.example.com,,Dormant,Low,0.0,No activity for 269 days and created more than 90 days ago.,,,,s.ali,Reactivation,2026-11-16
+L0237,Emma Sharma,Summit Works 44,emma.sharma@summit-works-44.example.com,,Dormant,Low,0.0,No activity for 345 days and created more than 90 days ago.,,,,k.dsouza,Reactivation,2026-11-16

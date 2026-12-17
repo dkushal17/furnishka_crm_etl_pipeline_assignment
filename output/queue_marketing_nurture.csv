@@ -1,0 +1,109 @@
+lead_id,name,company,email,phone,stage,priority,score,reason,renewal_due,contract_end,lifetime_value,owner,team,run_date
+L0051,Zara Brown,Zen Finance 7,zara.brown@zen-finance-7.example.com,,MQL,Low,38.5,Interested: score 38.5 (MQL starts at 30).,,,,,Marketing Nurture,2026-11-16
+L0060,Noah Nguyen,Apex Studio 57,noah.nguyen@apex-studio-57.example.com,919837568520,MQL,Low,37.0,Interested: score 37 (MQL starts at 30).,,,,,Marketing Nurture,2026-11-16
+L0048,Zara Garcia,Summit Labs 31,zara.garcia@summit-labs-31.example.com,,MQL,Low,35.5,Interested: score 35.5 (MQL starts at 30).,,,,a.rao,Marketing Nurture,2026-11-16
+L0192,Zara Garcia,Apex Retail 13,zara.garcia@apex-retail-13.example.com,4045557152,MQL,Low,35.0,Interested: score 35 (MQL starts at 30).,,,,k.dsouza,Marketing Nurture,2026-11-16
+L0211,Dev Roy,Nova Foods 46,dev.roy@nova-foods-46.example.com,,MQL,Low,35.0,Interested: score 35 (MQL starts at 30).,,,,m.chen,Marketing Nurture,2026-11-16
+L0220,Emma Müller,Cedar Health 21,emma.muller@cedar-health-21.example.com,,MQL,Low,34.0,Interested: score 34 (MQL starts at 30).,,,,a.rao,Marketing Nurture,2026-11-16
+L0050,Ethan Müller,Zen Labs 41,ethan.muller@zen-labs-41.example.com,,MQL,Low,33.5,Interested: score 33.5 (MQL starts at 30).,,,,a.rao,Marketing Nurture,2026-11-16
+L0209,Ethan Iyer,Bright Studio 1,ethan.iyer@bright-studio-1.example.com,,MQL,Low,33.5,Interested: score 33.5 (MQL starts at 30).,,,,k.dsouza,Marketing Nurture,2026-11-16
+L0186,Omar Lee,Zen Logistics 66,omar.lee@zen-logistics-66.example.com,919874174787,MQL,Low,32.5,Interested: score 32.5 (MQL starts at 30).,,,,a.rao,Marketing Nurture,2026-11-16
+L0035,Liam Müller,Zen Foods 74,liam.muller@zen-foods-74.example.com,919895918360,MQL,Low,31.0,Interested: score 31 (MQL starts at 30).,,,,s.ali,Marketing Nurture,2026-11-16
+L0105,Nina Khan,Bright Mobility 2,nina.khan@bright-mobility-2.example.com,,MQL,Low,31.0,Interested: score 31 (MQL starts at 30).,,,,k.dsouza,Marketing Nurture,2026-11-16
+L0157,Omar Brown,Pioneer Retail 27,omar.brown@pioneer-retail-27.example.com,,MQL,Low,31.0,Interested: score 31 (MQL starts at 30).,,,,,Marketing Nurture,2026-11-16
+L0079,Dev Singh,Zen Foods 22,dev.singh@zen-foods-22.example.com,919828687800,MQL,Low,30.5,Interested: score 30.5 (MQL starts at 30).,,,,k.dsouza,Marketing Nurture,2026-11-16
+L0026,Dev Iyer,Nova Logistics 85,dev.iyer@nova-logistics-85.example.com,,Subscriber,Low,29.5,"Score 29.5, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0082,Zara Kapoor,Orbit Logistics 2,zara.kapoor@orbit-logistics-2.example.com,,Subscriber,Low,29.0,"Score 29, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0117,Olivia Costa,Zen Works 66,olivia.costa@zen-works-66.example.com,919887652255,Subscriber,Low,28.5,"Score 28.5, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16
+L0076,Rohan Fox,Cedar Mobility 15,rohan.fox@cedar-mobility-15.example.com,,Subscriber,Low,27.5,"Score 27.5, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0131,Emma Khan,Zen Health 23,emma.khan@zen-health-23.example.com,919892510102,Subscriber,Low,27.0,"Score 27, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0150,Sofia Patel,Zen Foods 85,sofia.patel@zen-foods-85.example.com,919880574548,Subscriber,Low,27.0,"Score 27, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0003,Kabir Silva,Cedar Studio 2,kabir.silva@cedar-studio-2.example.com,919820099059,Subscriber,Low,26.5,"Score 26.5, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0085,Emma Costa,Cedar Health 82,emma.costa@cedar-health-82.example.com,,Subscriber,Low,26.0,"Score 26, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0096,Rohan Roy,North Finance 39,rohan.roy@north-finance-39.example.com,,Subscriber,Low,26.0,"Score 26, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0044,Maya Müller,Nova Health 48,maya.muller@nova-health-48.example.com,,Subscriber,Low,25.5,"Score 25.5, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0112,Omar Costa,North Health 98,omar.costa@north-health-98.example.com,,Subscriber,Low,25.5,"Score 25.5, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0143,Hana Das,Zen Foods 68,hana.das@zen-foods-68.example.com,5555558891,Subscriber,Low,24.0,"Score 24, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0023,Maya Khan,Pioneer Mobility 43,maya.khan@pioneer-mobility-43.example.com,,Subscriber,Low,23.0,"Score 23, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0074,Hana Smith,North Retail 85,hana.smith@north-retail-85.example.com,,Subscriber,Low,22.5,"Score 22.5, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0126,Hana Smith,Nova Labs 69,hana.smith@nova-labs-69.example.com,919845330756,Subscriber,Low,22.0,"Score 22, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0069,Olivia Müller,Cedar Labs 89,olivia.muller@cedar-labs-89.example.com,919877215278,Subscriber,Low,21.5,"Score 21.5, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0053,Arjun Silva,Orbit Mobility 39,arjun.silva@orbit-mobility-39.example.com,919812232974,Subscriber,Low,21.0,"Score 21, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0070,Rohan Müller,Apex Health 12,rohan.muller@apex-health-12.example.com,,Subscriber,Low,20.5,"Score 20.5, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0189,Isha Singh,Pioneer Labs 57,isha.singh@pioneer-labs-57.example.com,919888112812,Subscriber,Low,5.0,"Score 5, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0010,Rohan Costa,Pioneer Studio 78,rohan.costa@pioneer-studio-78.example.com,,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16
+L0027,Lucas Nguyen,Nova Works 38,lucas.nguyen@nova-works-38.example.com,6795552233,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0047,Nina Brown,North Labs 10,nina.brown@north-labs-10.example.com,919833173544,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0057,Nina Nguyen,Nova Logistics 2,nina.nguyen@nova-logistics-2.example.com,,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0059,Noah Walker,Bright Works 96,noah.walker@bright-works-96.example.com,,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0084,Noah Lee,Zen Foods 47,noah.lee@zen-foods-47.example.com,919833188838,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0089,Aarav Lee,Nova Health 27,aarav.lee@nova-health-27.example.com,919841966313,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0134,Hana Patel,Bright Works 57,hana.patel@bright-works-57.example.com,,Lost,Low,3.0,Status is Lost and no demo request or form in the last 30 days.,,,,k.dsouza,Marketing Nurture,2026-11-16
+L0176,Omar Brown,Zen Foods 56,omar.brown@zen-foods-56.example.com,7575554869,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0232,Noah Mehta,Cedar Studio 25,noah.mehta@cedar-studio-25.example.com,9885558592,Subscriber,Low,3.0,"Score 3, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0046,Chloe Das,North Mobility 18,chloe.das@north-mobility-18.example.com,,Subscriber,Low,2.5,"Score 2.5, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16
+L0052,Noah Brown,Zen Studio 52,noah.brown@zen-studio-52.example.com,2465551637,Subscriber,Low,2.5,"Score 2.5, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0008,Arjun Silva,Zen Finance 97,arjun.silva@zen-finance-97.example.com,,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16
+L0013,Ethan Smith,Zen Retail 14,ethan.smith@zen-retail-14.example.com,,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0068,Dev Walker,Nova Logistics 10,dev.walker@nova-logistics-10.example.com,7775551539,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0090,Rohan Smith,Zen Mobility 8,rohan.smith@zen-mobility-8.example.com,,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0114,Hana Patel,Blue Labs 65,hana.patel@blue-labs-65.example.com,,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0135,Olivia Roy,Apex Finance 36,olivia.roy@apex-finance-36.example.com,,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0140,Chloe Fox,Summit Mobility 74,chloe.fox@summit-mobility-74.example.com,,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0219,Sofia Silva,Summit Works 50,sofia.silva@summit-works-50.example.com,919862744287,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16
+L0229,Maya Kapoor,North Studio 55,maya.kapoor@north-studio-55.example.com,,Subscriber,Low,2.0,"Score 2, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0020,Dev Costa,Orbit Health 61,dev.costa@orbit-health-61.example.com,919864807553,Subscriber,Low,1.5,"Score 1.5, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0080,Liam Smith,Cedar Studio 96,liam.smith@cedar-studio-96.example.com,,Subscriber,Low,1.5,"Score 1.5, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0095,Aarav Kapoor,Orbit Logistics 43,aarav.kapoor@orbit-logistics-43.example.com,3335556582,Subscriber,Low,1.5,"Score 1.5, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0107,Dev Roy,Zen Health 61,dev.roy@zen-health-61.example.com,,Subscriber,Low,1.5,"Score 1.5, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16
+L0125,Noah Roy,Zen Finance 41,noah.roy@zen-finance-41.example.com,2045556131,Subscriber,Low,1.5,"Score 1.5, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0156,Kabir Fox,Bright Works 6,kabir.fox@bright-works-6.example.com,9015557124,Subscriber,Low,1.5,"Score 1.5, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0184,Sofia Garcia,North Mobility 17,sofia.garcia@north-mobility-17.example.com,919898099795,Subscriber,Low,1.5,"Score 1.5, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0017,Maya Rossi,Orbit Health 9,maya.rossi@orbit-health-9.example.com,2755551878,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0045,Lucas Patel,North Foods 47,lucas.patel@north-foods-47.example.com,,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0071,Dev Kapoor,Bright Foods 22,dev.kapoor@bright-foods-22.example.com,,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0120,Hana Patel,Zen Systems 63,hana.patel@zen-systems-63.example.com,,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0132,Aarav Sharma,Zen Studio 16,aarav.sharma@zen-studio-16.example.com,,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0160,Arjun Khan,Cedar Labs 84,arjun.khan@cedar-labs-84.example.com,919831212832,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16
+L0161,Lucas Khan,Summit Health 17,lucas.khan@summit-health-17.example.com,9805555372,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0163,Arjun Patel,Summit Systems 57,arjun.patel@summit-systems-57.example.com,4925558558,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0166,Olivia Rossi,Zen Studio 27,olivia.rossi@zen-studio-27.example.com,,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0169,Sofia Brown,Zen Foods 53,sofia.brown@zen-foods-53.example.com,919854800838,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0177,Hana Lee,Apex Works 83,hana.lee@apex-works-83.example.com,919822151134,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0204,Chloe Kapoor,Zen Logistics 34,chloe.kapoor@zen-logistics-34.example.com,,Subscriber,Low,1.0,"Score 1, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0091,Isha Das,Orbit Finance 53,isha.das@orbit-finance-53.example.com,,Subscriber,Low,0.5,"Score 0.5, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0170,Dev Fox,Blue Labs 25,dev.fox@blue-labs-25.example.com,,Subscriber,Low,0.5,"Score 0.5, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0002,Priya Fox,Summit Finance 27,priya.fox@summit-finance-27.example.com,919877834855,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0004,Omar Costa,Summit Systems 21,omar.costa@summit-systems-21.example.com,2395558711,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0011,Liam Costa,Bright Works 24,liam.costa@bright-works-24.example.com,5885556363,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0014,Kabir Khan,Cedar Labs 94,kabir.khan@cedar-labs-94.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0024,Priya Sharma,Blue Finance 8,priya.sharma@blue-finance-8.example.com,5835558056,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0025,Zara Walker,Zen Labs 30,zara.walker@zen-labs-30.example.com,,Lost,Low,0.0,Status is Lost and no demo request or form in the last 30 days.,,,,k.dsouza,Marketing Nurture,2026-11-16
+L0028,Kabir Singh,Nova Mobility 49,kabir.singh@nova-mobility-49.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0042,Chloe Mehta,North Mobility 95,chloe.mehta@north-mobility-95.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0043,Maya Iyer,Summit Logistics 26,maya.iyer@summit-logistics-26.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0061,Emma Singh,Cedar Works 49,emma.singh@cedar-works-49.example.com,8995559835,Lost,Low,0.0,Status is Lost and no demo request or form in the last 30 days.,,,,s.ali,Marketing Nurture,2026-11-16
+L0067,Maya Smith,Cedar Foods 49,maya.smith@cedar-foods-49.example.com,2575551154,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0072,Hana Fox,Summit Works 14,hana.fox@summit-works-14.example.com,,Lost,Low,0.0,Status is Lost and no demo request or form in the last 30 days.,,,,s.ali,Marketing Nurture,2026-11-16
+L0086,Lucas Garcia,Blue Finance 55,lucas.garcia@blue-finance-55.example.com,919880310522,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0101,Arjun Roy,Pioneer Mobility 87,arjun.roy@pioneer-mobility-87.example.com,3235558357,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0110,Maya Garcia,Blue Logistics 89,maya.garcia@blue-logistics-89.example.com,919865938669,Lost,Low,0.0,Status is Lost and no demo request or form in the last 30 days.,,,,,Marketing Nurture,2026-11-16
+L0127,Arjun Khan,Orbit Labs 23,arjun.khan@orbit-labs-23.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0137,Isha Brown,Orbit Retail 31,isha.brown@orbit-retail-31.example.com,4115554755,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0146,Kabir Mehta,Blue Retail 59,kabir.mehta@blue-retail-59.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0149,Ethan Kapoor,Orbit Studio 20,ethan.kapoor@orbit-studio-20.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,k.dsouza,Marketing Nurture,2026-11-16
+L0155,Lucas Costa,Apex Mobility 12,lucas.costa@apex-mobility-12.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0159,Hana Mehta,Cedar Retail 74,hana.mehta@cedar-retail-74.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0167,Hana Roy,Pioneer Labs 59,hana.roy@pioneer-labs-59.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0183,Emma Fox,Nova Finance 35,emma.fox@nova-finance-35.example.com,,Lost,Low,0.0,Status is Lost and no demo request or form in the last 30 days.,,,,,Marketing Nurture,2026-11-16
+L0188,Liam Brown,Cedar Finance 95,liam.brown@cedar-finance-95.example.com,3235559943,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0193,Isha Roy,Pioneer Retail 12,isha.roy@pioneer-retail-12.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0198,Dev Kapoor,Pioneer Works 59,dev.kapoor@pioneer-works-59.example.com,3355556021,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0206,Sofia Costa,Orbit Health 15,sofia.costa@orbit-health-15.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0208,Chloe Sharma,North Labs 96,chloe.sharma@north-labs-96.example.com,5565556770,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0221,Noah Rossi,Bright Mobility 42,noah.rossi@bright-mobility-42.example.com,,Lost,Low,0.0,Status is Lost and no demo request or form in the last 30 days.,,,,a.rao,Marketing Nurture,2026-11-16
+L0225,Emma Garcia,Orbit Logistics 57,emma.garcia@orbit-logistics-57.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,a.rao,Marketing Nurture,2026-11-16
+L0231,Hana Walker,Nova Mobility 79,hana.walker@nova-mobility-79.example.com,5095552435,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0235,Olivia Rossi,Bright Studio 78,olivia.rossi@bright-studio-78.example.com,919816767531,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,,Marketing Nurture,2026-11-16
+L0236,Sofia Brown,Apex Labs 94,sofia.brown@apex-labs-94.example.com,,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,m.chen,Marketing Nurture,2026-11-16
+L0238,Emma Das,Pioneer Finance 4,emma.das@pioneer-finance-4.example.com,919829539994,Subscriber,Low,0.0,"Score 0, below 30; not dormant.",,,,s.ali,Marketing Nurture,2026-11-16

@@ -1,0 +1,44 @@
+source_table,source_row,source_id,reason_code,detail
+leads,251,L8000,no_valid_contact,"email blank, phone blank"
+leads,252,L8001,no_valid_contact,"email blank, phone blank"
+leads,253,L8002,no_valid_contact,"email blank, phone blank"
+leads,254,L8003,no_valid_contact,"email blank, phone blank"
+leads,255,L8004,no_valid_contact,"email blank, phone blank"
+leads,256,L8500,no_valid_contact,"email invalid, phone blank"
+leads,257,L8501,no_valid_contact,"email invalid, phone blank"
+leads,258,L8502,no_valid_contact,"email invalid, phone blank"
+leads,259,L8503,no_valid_contact,"email invalid, phone blank"
+leads,241,L9000,merged_duplicate,"same email as L0097: merged into L0097, its child rows now belong to L0097"
+leads,242,L9001,merged_duplicate,"same email as L0134: merged into L0134, its child rows now belong to L0134"
+leads,243,L9002,merged_duplicate,"same email as L0189: merged into L0189, its child rows now belong to L0189"
+leads,244,L9003,merged_duplicate,"same email as L0064: merged into L0064, its child rows now belong to L0064"
+leads,245,L9004,merged_duplicate,"same email as L0027: merged into L0027, its child rows now belong to L0027"
+leads,246,L9005,merged_duplicate,"same email as L0084: merged into L0084, its child rows now belong to L0084"
+leads,247,L9006,merged_duplicate,"same email as L0133: merged into L0133, its child rows now belong to L0133"
+leads,248,L9007,merged_duplicate,"same email as L0150: merged into L0150, its child rows now belong to L0150"
+leads,249,L9008,merged_duplicate,"same email as L0050: merged into L0050, its child rows now belong to L0050"
+leads,250,L9009,merged_duplicate,"same email as L0211: merged into L0211, its child rows now belong to L0211"
+activities,958,A00586,duplicate_row,same activity_id already seen earlier in the file
+activities,959,A00646,duplicate_row,same activity_id already seen earlier in the file
+activities,960,A00816,duplicate_row,same activity_id already seen earlier in the file
+activities,961,A00791,duplicate_row,same activity_id already seen earlier in the file
+activities,962,A00725,duplicate_row,same activity_id already seen earlier in the file
+activities,963,A00317,duplicate_row,same activity_id already seen earlier in the file
+activities,943,A00943,lead_rejected,its lead L8000 was quarantined
+activities,944,A00944,lead_rejected,its lead L8001 was quarantined
+activities,945,A00945,lead_rejected,its lead L8002 was quarantined
+activities,946,A00946,lead_rejected,its lead L8003 was quarantined
+activities,947,A00947,lead_rejected,its lead L8004 was quarantined
+activities,948,A00948,orphan_lead,lead L7771 does not exist
+activities,949,A00949,orphan_lead,lead L7772 does not exist
+activities,950,A00950,orphan_lead,lead L7773 does not exist
+activities,951,A00951,orphan_lead,lead L7774 does not exist
+activities,952,A00952,orphan_lead,lead L7775 does not exist
+activities,953,A00953,orphan_lead,lead L7776 does not exist
+activities,954,A00954,future_dated,activity dated 2026-12-23 is after today
+activities,955,A00955,future_dated,activity dated 2026-12-01 is after today
+activities,956,A00956,future_dated,activity dated 2026-12-18 is after today
+activities,957,A00957,future_dated,activity dated 2026-11-26 is after today
+orders,67,O00067,orphan_lead,lead L7771 does not exist
+orders,68,O00068,orphan_lead,lead L7772 does not exist
+tickets,82,T00082,orphan_lead,lead L7773 does not exist
